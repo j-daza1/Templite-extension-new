@@ -1,0 +1,9 @@
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Backups e temporarios
+*.zip
+*.bak
+*~
