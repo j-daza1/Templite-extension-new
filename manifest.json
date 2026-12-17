@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "TempLite",
     "description": "extensão para ajudar no registro de issues",
-    "version": "1.1",
+    "version": "1.2",
     "icons": {
     "128": "TempLite.png"
     },
