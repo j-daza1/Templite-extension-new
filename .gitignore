@@ -7,3 +7,6 @@ Desktop.ini
 *.zip
 *.bak
 *~
+
+# Bundle do frontend do Sumo (apenas referência local de desenvolvimento — não versionar)
+index-BpvqCqvF.js

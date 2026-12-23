@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mock — Sumo Explorer (teste TempLite)</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 24px; background: #f4f5f7; }
+  h1 { font-size: 18px; }
+  p.note { color: #555; max-width: 720px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+  th, td { border: 1px solid #ddd; padding: 6px 10px; text-align: left; font-size: 13px; }
+  thead th { background: #4e5ba6; color: #fff; }
+  tr:hover { background: #eef0fa; }
+</style>
+</head>
+<body>
+  <h1>Mock — página de resultados do Sumo Explorer</h1>
+  <p class="note">
+    Página de teste para o fluxo TempLite + Sumo. A extensão injeta um botão
+    <b>TempLite</b> em cada linha de resultado. Ao clicar, a janela do TempLite abre
+    com <b>Conversation ID</b> e <b>Utterance</b> pré-preenchidos.<br><br>
+    Como servir: dentro da pasta <code>Extension</code>, rode
+    <code>python -m http.server 5000</code> e abra
+    <code>http://127.0.0.1:5000/test/mock-sumo.html</code>.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>_time</th>
+        <th>conversationId</th>
+        <th>utterance</th>
+        <th>bixbyResponse</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2026-12-21 09:12:44</td>
+        <td>conv-8f3a91c2-4b7e</td>
+        <td>quantos graus está em São Paulo</td>
+        <td>Agora em São Paulo faz 27 graus</td>
+      </tr>
+      <tr>
+        <td>2026-12-21 09:13:02</td>
+        <td>conv-2d77be05-9c1a</td>
+        <td>acorde me às sete da manhã</td>
+        <td>Alarme criado para 7:00 da manhã</td>
+      </tr>
+      <tr>
+        <td>2026-12-21 09:14:37</td>
+        <td>conv-a10f6c48-e3d2</td>
+        <td>me manda uma mensagem para a Maria</td>
+        <td>Para quem você quer enviar a mensagem?</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>

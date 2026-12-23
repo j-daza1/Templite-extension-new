@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "TempLite",
     "description": "extensão para ajudar no registro de issues",
-    "version": "1.2",
+    "version": "3.1",
     "icons": {
     "128": "TempLite.png"
     },
@@ -18,16 +18,20 @@
         },
         {
             "matches": ["http://127.0.0.1:5000/*"],
-            "js": ["content-script.js"]
+            "js": ["content-script.js", "content-script-sumo.js"]
+        },
+        {
+            "matches": ["https://sumologic.bixbydev.com/*"],
+            "js": ["content-script-sumo.js"]
         }
     ],
     "options_page": "options.html",
     "web_accessible_resources": [
         {
             "resources": ["agents_report.json"],
-            "matches": ["https://jira-la.secext.samsung.net/*", "https://splm.sec.samsung.net/*"]
+            "matches": ["https://jira-la.secext.samsung.net/*", "https://splm.sec.samsung.net/*", "https://sumologic.bixbydev.com/*"]
         }
     ],
-    "permissions": ["storage", "clipboardWrite", "windows", "activeTab", "scripting"],
-    "host_permissions": ["https://jira-la.secext.samsung.net/*", "http://127.0.0.1:*/*"]
+    "permissions": ["storage", "clipboardWrite", "windows", "activeTab", "scripting", "cookies"],
+    "host_permissions": ["https://jira-la.secext.samsung.net/*", "http://127.0.0.1:*/*", "https://sumologic.bixbydev.com/*", "https://*.bixbydev.com/*", "http://*.bixbydev.com/*"]
 }
