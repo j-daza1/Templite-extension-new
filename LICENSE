@@ -1,0 +1,15 @@
+TempLite — uso interno
+
+Copyright (c) 2026 Samsung Research — time Bixby
+
+Este software é de uso INTERNO do time. É permitido:
+  - clonar, instalar e usar a extensão para fins de trabalho;
+  - modificar o código e propor melhorias via pull request.
+
+Não é permitido:
+  - distribuir, publicar ou repassar este código (ou builds dele)
+    para fora da Samsung;
+  - remover este aviso.
+
+Dúvidas de uso e contribuição: ver GUIA-INSTALACAO.md e ARQUITETURA.md
+neste repositório.

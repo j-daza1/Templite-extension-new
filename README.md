@@ -2,6 +2,9 @@
 
 Extensão que automatiza o registro de bugs no Jira (projeto BXBNG, tipo "Story Bug"): gera o template do bug e cria a issue automaticamente via API REST do Jira, com todos os campos customizados (Severity, Occurrence Frequency, Phase Step, Reproduction Steps, Priority etc.).
 
+> 📦 **Vai instalar ou usar?** → leia o **[GUIA-INSTALACAO.md](GUIA-INSTALACAO.md)** (passo a passo completo para o time)
+> 🏗️ **Vai ler ou dar manutenção no código?** → leia o **[ARQUITETURA.md](ARQUITETURA.md)** (fluxos, segurança, privacidade)
+
 ## 📜 A história da TempLite
 
 A TempLite nasceu de um incômodo simples: registrar um bug da Bixby no Jira
