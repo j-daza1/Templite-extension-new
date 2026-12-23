@@ -2,6 +2,44 @@
 
 Extensão que automatiza o registro de bugs no Jira (projeto BXBNG, tipo "Story Bug"): gera o template do bug e cria a issue automaticamente via API REST do Jira, com todos os campos customizados (Severity, Occurrence Frequency, Phase Step, Reproduction Steps, Priority etc.).
 
+## 📜 A história da TempLite
+
+A TempLite nasceu de um incômodo simples: registrar um bug da Bixby no Jira
+exigia preencher **à mão** sempre os mesmos campos — device, agent/function,
+utterance, severity, priority, reproduction steps... — copiando e colando
+informações espalhadas entre o Log Tool, o Sumo e o Jira. Era lento, sujeito a
+erro e a todo momento a gente se pegava pensando: "isso podia ser automático".
+
+**A primeira versão** era só isso: um formulário que montava o template do bug
+formatado e copiava para a área de transferência. Mesmo assim, já economizava
+vários minutos por issue — e o formulário passou a ser usado pelo time no dia
+a dia.
+
+**A partir daí, cada iteração atacou o próximo gargalo do fluxo:**
+
+- **Criação direta da issue** — deixou de ser só template: a extensão passou a
+  chamar a API REST do Jira e criar a issue de verdade, com todos os campos
+  customizados do projeto (Severity, Occurrence Frequency, Phase Step...),
+  abrindo o link pronto ao final.
+- **Preenchimento a partir da fonte** — surgiram os botões injetados no
+  **Jira**, no **PLM** e no **Bixby Log Tool**: em vez de copiar conversation
+  ID e utterance à mão, um clique exporta a linha direto para o formulário.
+- **Integração com o Sumo** — veio a pergunta óbvia: "por que preciso abrir o
+  Sumo para achar a conversa?". Primeiro a extensão passou a extrair dados das
+  páginas do Sumo Explorer; e depois o passo natural: **o Sumo dentro da
+  TempLite**.
+
+**Hoje (v3.1)**, a TempLite é praticamente a jornada completa do registro de um
+bug de Bixby em uma janela só: você cola a **frase**, o **Conversation ID** ou
+o **Request ID**, a busca roda no Sumo Explorer na sessão do seu navegador, a
+lista de conversas aparece com **device** e **horário**, um clique preenche o
+formulário, o botão **👁** mostra a **resposta da Bixby** (o que apareceu na
+tela e o que ela falou) — e a issue é criada no Jira com tudo preenchido.
+
+O que começou como um copiador de template virou uma ferramenta de busca,
+conferência e registro — construída a partir de problemas reais do time, um
+gargalo de cada vez. E deve continuar assim. 🚀
+
 ## Instalação (primeira vez)
 
 1. Clone o repositório (ou baixe o zip e extraia) em uma **pasta fixa** do computador — a pasta não pode ser apagada depois
